@@ -1,0 +1,99 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[W1214 04:51:19.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [kubernetes.docker.internal]:29500 (system error: 10049 - The requested address is not valid in its context.).
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 04:51:19.287000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 04:51:20.708000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+[W1214 04:51:24.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [kubernetes.docker.internal]:29500 (system error: 10049 - The requested address is not valid in its context.).
+[W1214 04:51:24.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [kubernetes.docker.internal]:29500 (system error: 10049 - The requested address is not valid in its context.).
+[W1214 04:51:24.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [kubernetes.docker.internal]:29500 (system error: 10049 - The requested address is not valid in its context.).
+[W1214 04:51:24.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [kubernetes.docker.internal]:29500 (system error: 10049 - The requested address is not valid in its context.).
+[rank 0] режим=fail кроків за епоху=72 старт з нуля
+W1214 04:51:28.055000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 9752 closing signal CTRL_C_EVENT
+W1214 04:51:28.055000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 16900 closing signal CTRL_C_EVENT
+W1214 04:51:28.056000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 17896 closing signal CTRL_C_EVENT
+W1214 04:51:58.066000 13192 .venv\Lib\site-packages\torch\distributed\elastic\agent\server\api.py:752] Received 2 death signal, shutting down workers
+W1214 04:51:58.068000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 9752 closing signal SIGINT
+W1214 04:51:58.068000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 9752 closing signal SIGTERM
+W1214 04:51:58.069000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 16900 closing signal SIGTERM
+W1214 04:51:58.069000 13192 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 17896 closing signal SIGTERM
+Traceback (most recent call last):
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\agent\server\api.py", line 744, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\agent\server\api.py", line 923, in _invoke_run
+    run_result = self._monitor_workers(self._worker_group)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\metrics\api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\agent\server\local_elastic_agent.py", line 629, in _monitor_workers
+    result = self._pcontext.wait(0)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 622, in wait
+    return self._poll()
+           ^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 990, in _poll
+    self.close()  # terminate all running procs
+    ^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 661, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 1040, in _close
+    handler.proc.wait(time_to_wait)
+  File "C:\Users\mirna\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1590, in _wait
+    result = _winapi.WaitForSingleObject(self._handle,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 13192 got signal: 2
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\run.py", line 1142, in <module>
+    main()
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\errors\__init__.py", line 384, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\run.py", line 1138, in main
+    run(args)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\run.py", line 1129, in run
+    elastic_launch(
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\launcher\api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\launcher\api.py", line 377, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\metrics\api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\agent\server\api.py", line 753, in run
+    self._shutdown(e.sigval, timeout=self._shutdown_timeout)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\agent\server\local_elastic_agent.py", line 541, in _shutdown
+    self._pcontext.close(death_sig, timeout)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 661, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 1033, in _close
+    handler.close(death_sig=death_sig)
+  File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\subprocess_handler\subprocess_handler.py", line 83, in close
+    self.proc.send_signal(death_sig)
+  File "C:\Users\mirna\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1665, in send_signal
+    raise ValueError("Unsupported signal: {}".format(sig))
+ValueError: Unsupported signal: 2

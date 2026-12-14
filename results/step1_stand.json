@@ -1,0 +1,10 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz",
+  "c_phys": 8,
+  "c_logical": 16,
+  "ram_gb": 31.8,
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "pytorch": "2.15.0+cpu",
+  "n_th": 2
+}

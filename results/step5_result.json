@@ -1,0 +1,8 @@
+{
+  "attempt": 1,
+  "resumed_from_step": 40,
+  "steps_total": 216,
+  "acc": 0.6115598885793871,
+  "auc": 0.8867821335072862,
+  "train_time_after_restart_s": 3.4649152755737305
+}

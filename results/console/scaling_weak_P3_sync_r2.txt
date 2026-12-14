@@ -1,0 +1,22 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 03:46:02.943000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 03:46:04.383000 26468 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+== weak, режим sync: P = 3, b = 24, B_P = 72, n_th = 2, eta = 0.02 ==
+  t_step (медіана) = 9.80 мс
+  t (50 кроків)    = 0.493 с
+  X = 7305.8 прикл./с
+Результати записано: C:\Users\mirna\PycharmProjects\lab6\results\scaling_weak_P3_sync_r2.json
+[0m[0m[0m[0m

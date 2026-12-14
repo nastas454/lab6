@@ -1,0 +1,18 @@
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 03:36:14.792000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "C:\Users\mirna\PycharmProjects\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+W1214 03:36:16.231000 13984 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+== strong, режим sync: P = 1, b = 96, B_P = 96, n_th = 2, eta = 0.02 ==
+  t_step (медіана) = 11.98 мс
+  t (50 кроків)    = 0.617 с
+  X = 7779.6 прикл./с
+Результати записано: C:\Users\mirna\PycharmProjects\lab6\results\scaling_strong_P1_sync_r1.json
+[0m[0m
